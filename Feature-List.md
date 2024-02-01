@@ -13,7 +13,6 @@
 3. ## Direct Messages
 * Users should be able to view all direct messages between them and another user.
 * Users should be able to create new direct messages.
-* Users should be able to update messages they sent.
 * Users should be able to delete messages they sent.
 
 4. ## Search/Filter
