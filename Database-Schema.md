@@ -1,0 +1,1 @@
+![](https://github.com/KatharineArburn/brick-swap/blob/project-planning/images/Neighborhood%20Brick%20Swap.png)
