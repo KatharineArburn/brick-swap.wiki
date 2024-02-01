@@ -17,8 +17,8 @@
 * Users should be able to delete messages they sent.
 
 4. ## Search/Filter
-Users should be able to search by name and set age.
-Users should be able to view the results of their search.
+* Users should be able to search by name and set age.
+* Users should be able to view the results of their search.
 
 5. ## Wishlist
 * Users should be able to add a lego set to their wishlist.
