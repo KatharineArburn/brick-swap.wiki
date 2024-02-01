@@ -133,3 +133,19 @@
   * When I'm on the `/users/:userId/inbox` page:
     * I can click "Delete" to permanently delete a message tread.
       * So that when I am done with a conversation, I can delete the thread and keep my inbox organized.
+
+## Search/Filter
+
+### Search Lego Sets
+
+* As a logged in _or_ logged out user, I want to be able to search available lego sets.
+  * When I'm on the `/legosets` page:
+    * I can complete a use the search box to filter sets by name, id, theme, tags.
+      * So that I can easily find sets I am looking for.
+
+### Viewing Search results
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the available lego that match my search criteria.
+  * When I'm on the `/legosets` page:
+    * I can view the relevant lego sets.
+      * So that I can review the sets and add them to my wishlist.
