@@ -50,7 +50,7 @@
 ### Viewing Lego Sets
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the available lego to trade.
-  * When I'm on the `/legosets` page:
+  * When I'm on the `/lego` page:
     * I can view the ten most recently added sets.
       * So that I can review the available sets and add them to my wishlist.
 
@@ -62,14 +62,14 @@
 ### Updating Lego Sets
 
 * As a logged in user, I want to be able to edit my Lego Sets by clicking an Edit button associated with the Lego Sets on my profile page.
-  * When I'm on the `/users/:id/lego` page:
+  * When I'm on the `/profile/:userid` page:
     * I can click "Edit" to make permanent changes to Lego Sets I have added.
       * So that I can fix any errors I make in my Lego Sets.
 
 ### Deleting Lego Sets
 
 * As a logged in user, I want to be able to delete my Lego Sets by clicking a Delete button associated with the Lego Sets on my profile page.
-  * When I'm on the `/users/:id/lego` page:
+  * When I'm on the `/profile/:userid` page:
     * I can click "Delete" to permanently delete a Lego Sets I have added.
       * So that when I realize I shouldn't I no longer want to trade this set, I can easily remove it.
 
@@ -85,7 +85,7 @@
 ### Viewing Tags
 
 * As a logged in _or_ logged out user, I want to be able to view the tags of the available lego to trade.
-  * When I'm on the `/legosets` page:
+  * When I'm on the `/lego` page:
     * I can view the tags of the lego sets.
       * So that I can review the available sets with tags that interest me.
 
@@ -97,14 +97,14 @@
 ### Updating Tags
 
 * As a logged in user, I want to be able to edit my Tags by clicking an Edit button associated with the Lego Sets on my profile page.
-  * When I'm on the `/users/:id/lego` page:
+  * When I'm on the `/profile/:userid` page:
     * I can click "Edit Tags" to make permanent changes to Tags I have added.
       * So that I can fix any errors I make in my Tags.
 
 ### Deleting Tags
 
 * As a logged in user, I want to be able to delete my Lego Sets by clicking a Delete button associated with the Tags on my profile page.
-  * When I'm on the `/users/:id/lego` page:
+  * When I'm on the `/profile/:userid` page:
     * I can click "Delete Tag" to permanently delete a Tag I have added.
       * So that when I realize I shouldn't I no longer want a tag on this set, I can easily remove it.
 
@@ -113,24 +113,24 @@
 ### Create Messages
 
 * As a logged in user, I want to be message other users.
-  * When I'm on the `/lego/:id` or `/user/:userId` page:
+  * When I'm on the `/lego/:id` or `/profile/:userId` page:
     * I can message other users about their lego sets.
       
 
 ### Viewing Messages
 
 * As a logged in user, I want to be able to view the messages I've sent and received.
-  * When I'm on the `/users/:userId/inbox` page:
+  * When I'm on the `/profile/:userId/inbox` page:
     * I can view the ten most recently received messages.
       * So that I respond to messages I've received.
-  * When I'm on the `/users/:userId/outbox` page:
+  * When I'm on the `/profile/:userId/outbox` page:
     * I can view the ten most recently sent messages.
       * So that I review the messages I've sent.
 
 ### Deleting Message Threads
 
 * As a logged in user, I want to be able to delete message threads by clicking a Delete button associated with the messages in my inbox.
-  * When I'm on the `/users/:userId/inbox` page:
+  * When I'm on the `/profile/:userId/inbox` page:
     * I can click "Delete" to permanently delete a message tread.
       * So that when I am done with a conversation, I can delete the thread and keep my inbox organized.
 
@@ -139,13 +139,13 @@
 ### Search Lego Sets
 
 * As a logged in _or_ logged out user, I want to be able to search available lego sets.
-  * When I'm on the `/legosets` page:
+  * When I'm on the `/lego` page:
     * I can complete a use the search box to filter sets by name, id, theme, tags.
       * So that I can easily find sets I am looking for.
 
 ### Viewing Search results
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the available lego that match my search criteria.
-  * When I'm on the `/legosets` page:
+  * When I'm on the `/lego` page:
     * I can view the relevant lego sets.
       * So that I can review the sets and add them to my wishlist.
