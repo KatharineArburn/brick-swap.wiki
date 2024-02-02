@@ -1,1 +1,1 @@
-![](images/Neighborhood Brick Swap (1).png)
+![](https://github.com/KatharineArburn/brick-swap/blob/models-migrations-seeders/images/Neighborhood%20Brick%20Swap%20(1).png)
