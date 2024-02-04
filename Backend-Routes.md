@@ -17,8 +17,8 @@ This web app uses the following API routes to dynamically update the page to cre
   
   * `GET /api/lego/:legoid/tags` - view lego set tags
   * `POST /api/lego/:legoid/tags` - add new tags to lego the user owns
-  * `PUT /api/lego/:legoid/tags` - update tags to lego
-  * `DELETE /api/lego/:legoid/tags` - delete tags on a lego set
+  * `PUT /api/tag/:tags` - update tags to lego
+  * `DELETE /api/tag/:tags` - delete tags on a lego set
 
 ## Direct Messages
   
