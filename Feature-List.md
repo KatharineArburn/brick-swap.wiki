@@ -23,10 +23,3 @@
 * Users should be able to add a lego set to their wishlist.
 * Users should be able to delete a lego set from their wishlist.
 * Users should be able to view all lego sets in their wishlist.
-
-6. ## Followers
-* Users should be able to view the users they follow.
-* Users should be able to view the users following them.
-* Users should be able to view lego sets and wishlist of users they follow.
-* Users should be able to their add users to their follow list.
-* Users should be able to remove users from their follow list.
