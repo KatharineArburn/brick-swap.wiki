@@ -24,8 +24,8 @@ This web app uses the following API routes to dynamically update the page to cre
   
   * `GET /api/profile/:userid/inbox` - view message inbox
   * `GET /api/profile/:userid/outbox` - view message outbox
-  * `POST /api/profile/:userid/outbox` - sent a new message
-  * `DELETE /api/profile/:userid/inbox` - delete message thread
+  * `POST /api/profile/:userid/outbox` - send a new message
+  * `DELETE /api/profile/:messageId` - delete message
 
 ## Wishlist
   
