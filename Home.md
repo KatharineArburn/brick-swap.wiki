@@ -7,3 +7,5 @@ Welcome to the brick-swap wiki!
 [User Stories](https://github.com/KatharineArburn/brick-swap/wiki/User-Stories)
 
 [Backend Routes](https://github.com/KatharineArburn/brick-swap/wiki/Backend-Routes)
+
+[Wireframe](https://github.com/KatharineArburn/brick-swap/wiki/Wireframe)
